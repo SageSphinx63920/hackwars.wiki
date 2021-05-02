@@ -1,0 +1,3 @@
+Welcome to the hackwars wiki!
+ 
+Comming soon...
